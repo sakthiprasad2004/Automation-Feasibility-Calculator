@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Automation Feasibility Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Automation Feasibility Calculator</h1>
+
+<div class="container">
+    <input id="process" placeholder="Process Name">
+    <input id="manualTime" type="number" placeholder="Manual Time (mins)">
+    <input id="frequency" type="number" placeholder="Frequency per Month">
+    <input id="errorRate" type="number" placeholder="Error Rate (%)">
+    <input id="complexity" type="number" min="1" max="5" placeholder="Complexity (1-5)">
+    <input id="maintenance" type="number" placeholder="Maintenance Effort (hrs/month)">
+    
+    <button onclick="submitData()">Evaluate</button>
+
+    <div id="result"></div>
+</div>
+
+<h3>Sample Test Cases</h3>
+
+<table border="1" width="100%">
+  <tr>
+    <th>Process</th>
+    <th>Manual Time</th>
+    <th>Frequency</th>
+    <th>Error %</th>
+    <th>Complexity</th>
+    <th>Action</th>
+  </tr>
+
+  <tr>
+    <td>Invoice Generation</td>
+    <td>60</td>
+    <td>30</td>
+    <td>10</td>
+    <td>1</td>
+    <td><button onclick="loadTestCase(60,30,10,1,2,'Invoice Generation')">Load</button></td>
+  </tr>
+
+  <tr>
+    <td>Daily Report</td>
+    <td>30</td>
+    <td>20</td>
+    <td>5</td>
+    <td>2</td>
+    <td><button onclick="loadTestCase(30,20,5,2,2,'Daily Report')">Load</button></td>
+  </tr>
+
+  <tr>
+    <td>Compliance Report</td>
+    <td>120</td>
+    <td>1</td>
+    <td>2</td>
+    <td>4</td>
+    <td><button onclick="loadTestCase(120,1,2,4,3,'Compliance Report')">Load</button></td>
+  </tr>
+</table>
+
+<button onclick="exportExcel()">Export Results to Excel</button>
+
+<h3>Evaluation History</h3>
+<table id="historyTable" border="1" width="100%">
+  <tr>
+    <th>Process</th>
+    <th>ROI</th>
+    <th>Risk</th>
+    <th>Recommendation</th>
+  </tr>
+</table>
+
+<button onclick="loadHistory()">Load History</button>
+
+<script src="script.js"></script>
+</body>
+</html>

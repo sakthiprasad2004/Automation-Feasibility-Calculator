@@ -1,0 +1,5 @@
+ID,Process Name,Manual Time,Frequency,Error Rate,Complexity,Maintenance Effort,ROI,Risk Score,Recommendation
+1,Daily Regression Report,30,20,5.0,2,2.0,5.0,4.5,Consider Automation
+2,,0,0,0.0,0,0.0,inf,0.0,Not Worth Automating
+3,Daily Regression Report,30,20,5.0,2,2.0,5.0,4.5,Consider Automation
+4,Daily Regression Report,82,56,2.0,1,6.0,0.57,2.2,Strongly Automate
